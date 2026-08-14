@@ -4,8 +4,8 @@ I build practical backend systems and AI-enabled business tools with a focus on 
 
 ## Selected work
 
-- **Aiva AI Business Assistant** — multi-tenant SaaS for CRM, booking, sales analytics, role-based administration, and WhatsApp-assisted workflows. A sanitized portfolio release is being prepared for public access.
-- **Auth API** — backend authentication API demonstrating secure application structure and API design.
+- **[Aiva AI Business Assistant](https://github.com/Darkhangg/aiva-ai-business-assistant)** — public portfolio edition of a multi-tenant SaaS for CRM, booking, sales analytics, role-based administration, and provider-based messaging workflows.
+- **[Auth API](https://github.com/Darkhangg/auth-api)** — backend authentication API demonstrating secure application structure and API design.
 
 ## Core stack
 
